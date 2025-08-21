@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>opacity</title>
+    <link rel="icon" type="image/x-icon" href="./assets/img-three.jpeg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .img {
+            display: inline-block;
+            width: 500px;
+        }
+        .without-opacity {
+            width: 600px;
+            height: 500px;
+            margin-left: 100px;
+        }
+        .with-opacity {
+            width: 600px;
+            height: 500px;
+            margin-left: 300px;
+            opacity: 0.5;
+        }
+        .head {
+            text-align: center;
+            padding-top: 40px;
+            padding-bottom: 30px;
+            font-size: 40px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            color: green;
+        }
+        .img-para {
+            text-align: center;
+            font-size: 30px;
+            margin: 10px 110px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            color: green;
+        }
+        .imgs-para {
+            text-align: center;
+            font-size: 30px;
+            width: 300px;
+            margin-left: 320px;
+            padding-left: 20px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            color: green;
+        }
+        @media (min-width: 767px) and (max-width: 992px) {
+            .resp-img img {
+                width: 100%;
+            }
+            .resp-imgs img {
+                width: 600px;
+                margin-left: -10px;
+                padding-left: 100px;
+                margin-top: 100px;
+            }
+            .resp-opacity {
+                margin-left: -10px;
+                padding-left: 100px;
+                width: 600px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="head res-head">OPACITY</h1>
+        <div class="img resp-img">
+            <img class="without-opacity resp-without" src="./assets/img-three.jpeg" alt="hema" width="300"
+                height="300" />
+            <h4 class="img-para">without opacity</h4>
+        </div>
+        <div class="img resp-imgs">
+            <img class="with-opacity" src="./assets/img-three.jpeg" alt="hema-one" width="300" height="300" />
+            <h4 class="imgs-para resp-opacity">with opacity-0.5</h4>
+        </div>
+    </div>
+</body>
+</html>
